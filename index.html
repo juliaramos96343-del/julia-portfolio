@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Julia Ramos Azevedo — Professional Portfolio</title>
+<style>
+:root{
+  --bg:#f7f7f5; --card:#ffffff; --ink:#171717; --muted:#666;
+  --line:#e7e5e1; --accent:#273b5c; --soft:#eef2f7;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+a{color:inherit}
+.container{max-width:1050px;margin:auto;padding:0 28px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:25px 0;font-size:14px}
+.logo{font-weight:800;letter-spacing:.02em}
+.navlinks{display:flex;gap:22px;color:#555}
+.hero{display:grid;grid-template-columns:1.35fr .65fr;gap:70px;align-items:center;padding:85px 0 105px}
+.kicker{text-transform:uppercase;letter-spacing:.16em;font-size:12px;color:var(--accent);font-weight:800}
+h1{font-size:clamp(46px,7vw,78px);line-height:.98;letter-spacing:-.055em;margin:18px 0 24px}
+.hero p{font-size:19px;max-width:650px;color:#555}
+.photo-wrap{display:flex;justify-content:center}
+.photo{width:310px;height:390px;object-fit:cover;border-radius:170px 170px 22px 22px;box-shadow:0 25px 70px rgba(0,0,0,.12)}
+.pillrow{display:flex;flex-wrap:wrap;gap:9px;margin-top:28px}
+.pill{padding:8px 13px;background:var(--soft);border-radius:999px;font-size:13px}
+section{padding:80px 0;border-top:1px solid var(--line)}
+.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:35px}
+h2{font-size:37px;letter-spacing:-.035em;margin:0}
+.section-head p{color:#777;max-width:520px;margin:0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.about p{font-size:17px;color:#555}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.skill{padding:18px 20px;border:1px solid var(--line);background:white;border-radius:14px;font-weight:650}
+.projects{display:grid;gap:20px}
+.project{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px}
+.project-top{display:flex;justify-content:space-between;gap:20px;align-items:start}
+.project h3{margin:0;font-size:24px}
+.tag{font-size:11px;text-transform:uppercase;letter-spacing:.12em;background:#f0eee9;padding:7px 10px;border-radius:999px;white-space:nowrap}
+.project p{color:#666}
+.case{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+.case div{background:#faf9f6;border-radius:14px;padding:17px}
+.case strong{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.12em;margin-bottom:7px;color:#555}
+.chat{margin-top:22px;border:1px solid var(--line);border-radius:16px;padding:18px;background:#fff}
+.msg{padding:12px 14px;border-radius:12px;margin:8px 0;max-width:86%}
+.customer{background:#f0f0ee}
+.agent{background:var(--soft);margin-left:auto}
+.note{font-size:12px;color:#777;font-style:italic}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.step{background:white;border:1px solid var(--line);border-radius:18px;padding:22px}
+.step span{font-size:12px;color:#777}
+.step h3{margin:8px 0 4px}
+.cta{background:var(--ink);color:white;border-radius:28px;padding:50px}
+.cta p{color:#c9c9c9;max-width:650px}
+footer{padding:45px 0;color:#777;font-size:13px}
+@media(max-width:760px){
+ .hero,.about,.case{grid-template-columns:1fr}
+ .hero{padding:55px 0 75px;gap:45px}
+ .photo{width:240px;height:300px}
+ .process{grid-template-columns:1fr 1fr}
+ .navlinks{display:none}
+}
+</style>
+</head>
+<body>
+<div class="container">
+<nav>
+  <div class="logo">JRA.</div>
+  <div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+</nav>
+
+<header class="hero">
+  <div>
+    <div class="kicker">Customer Support · English Communication · AI</div>
+    <h1>Clear communication. Thoughtful solutions.</h1>
+    <p>
+      Hi, I’m Julia — a Brazilian professional with an academic background in Gastronomy and Information Technology,
+      strong English communication skills, and a growing focus on customer support, customer success and AI-related work.
+    </p>
+    <div class="pillrow">
+      <span class="pill">English — Advanced</span>
+      <span class="pill">Portuguese — Native</span>
+      <span class="pill">Problem Solving</span>
+      <span class="pill">AI Tools</span>
+      <span class="pill">Written Communication</span>
+    </div>
+  </div>
+  <div class="photo-wrap"><img class="photo" src="julia-profile.jpg" alt="Julia Ramos Azevedo"></div>
+</header>
+
+<section id="about">
+  <div class="section-head">
+    <h2>About me</h2>
+    <p>A practical portfolio built around the kind of work I want to do next.</p>
+  </div>
+  <div class="about">
+    <div>
+      <p>
+        I enjoy understanding what people need, organizing information and turning a confusing situation into a clear next step.
+        My background combines technology education, hospitality and food production, which has helped me develop adaptability,
+        attention to detail and the ability to work in fast-moving environments.
+      </p>
+      <p>
+        I’m especially interested in opportunities where I can use English every day and combine communication with technology.
+      </p>
+    </div>
+    <div id="skills">
+      <div class="skills">
+        <div class="skill">Customer Communication</div>
+        <div class="skill">Written English</div>
+        <div class="skill">Problem Solving</div>
+        <div class="skill">Empathy & De-escalation</div>
+        <div class="skill">AI-assisted Workflows</div>
+        <div class="skill">Attention to Detail</div>
+        <div class="skill">Adaptability</div>
+        <div class="skill">Information Organization</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-head">
+    <h2>Selected projects</h2>
+    <p>All projects below are simulations created to demonstrate my approach, communication style and problem-solving skills.</p>
+  </div>
+
+  <div class="projects">
+
+    <article class="project">
+      <div class="project-top">
+        <h3>01 — Customer Support: Cancellation Request</h3>
+        <span class="tag">Simulation</span>
+      </div>
+      <p>A customer wants to cancel a service because the cost has become difficult to manage.</p>
+      <div class="case">
+        <div><strong>Objective</strong>Understand the concern, avoid making unauthorized promises, explain available options and leave the customer feeling heard.</div>
+        <div><strong>Skills demonstrated</strong>Empathy · Active listening · Policy awareness · Retention · Clear written English</div>
+      </div>
+      <div class="chat">
+        <div class="msg customer"><b>Customer:</b> “I need to cancel. The program is too expensive for me right now.”</div>
+        <div class="msg agent"><b>Julia:</b> “I completely understand that cost can be an important factor. Before we proceed with the cancellation, I’d like to understand a little more about what’s making the program difficult right now. That way, I can make sure I explain the options available to you and help you make the best decision.”</div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-top">
+        <h3>02 — Difficult Customer: De-escalation</h3>
+        <span class="tag">Simulation</span>
+      </div>
+      <p>A customer is frustrated after receiving conflicting information and wants an immediate resolution.</p>
+      <div class="case">
+        <div><strong>Approach</strong>Acknowledge the frustration → clarify the facts → take ownership of the next step → communicate what can actually be done.</div>
+        <div><strong>Skills demonstrated</strong>De-escalation · Professional tone · Ownership · Accuracy</div>
+      </div>
+      <div class="chat">
+        <div class="msg customer"><b>Customer:</b> “This is ridiculous. I’ve already explained this twice and nobody is helping me.”</div>
+        <div class="msg agent"><b>Julia:</b> “I understand why you’re frustrated, especially after having to explain the situation more than once. I’ll review the information carefully from here so you don’t have to repeat everything again. I’ll also be clear about what I can resolve directly and what may require another team.”</div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-top">
+        <h3>03 — Customer Success: Retention Conversation</h3>
+        <span class="tag">Simulation</span>
+      </div>
+      <p>A customer is considering leaving because they do not feel they are getting enough value from a service.</p>
+      <div class="case">
+        <div><strong>Objective</strong>Identify the real reason behind the cancellation request and connect the service to the customer’s needs without pressuring them.</div>
+        <div><strong>Skills demonstrated</strong>Discovery questions · Value communication · Empathy · Customer-focused thinking</div>
+      </div>
+      <div class="chat">
+        <div class="msg customer"><b>Customer:</b> “I don’t think I’m getting enough out of this anymore.”</div>
+        <div class="msg agent"><b>Julia:</b> “That makes sense. Before we make any changes, could you tell me which part of the service hasn’t been meeting your expectations? I’d like to understand what you originally hoped to achieve and whether there’s an option that would better fit that goal.”</div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-top">
+        <h3>04 — AI Response Evaluation</h3>
+        <span class="tag">Simulation</span>
+      </div>
+      <p>Evaluate two AI-generated customer support responses and determine which one is more useful to the customer.</p>
+      <div class="case">
+        <div><strong>Evaluation criteria</strong>Accuracy · Relevance · Natural English · Empathy · Completeness · Policy safety</div>
+        <div><strong>Skills demonstrated</strong>Critical thinking · English comprehension · Attention to detail · AI-assisted evaluation</div>
+      </div>
+      <div class="chat">
+        <div class="msg customer"><b>Prompt:</b> “I was charged after requesting cancellation. What happened?”</div>
+        <div class="msg agent"><b>Evaluation:</b> Prefer the response that acknowledges the concern, avoids inventing account details, clearly explains the next verification step and does not promise a refund before checking the account.</div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-top">
+        <h3>05 — Portuguese → English Communication</h3>
+        <span class="tag">Simulation</span>
+      </div>
+      <p>Adapt a customer-facing message from Brazilian Portuguese into natural, professional English rather than translating word-for-word.</p>
+      <div class="case">
+        <div><strong>Focus</strong>Meaning · Tone · Cultural context · Natural phrasing · Customer-friendly language</div>
+        <div><strong>Skills demonstrated</strong>English writing · Localization · Tone adaptation · Attention to nuance</div>
+      </div>
+      <div class="chat">
+        <div class="msg customer"><b>Portuguese source:</b> “Entendo que isso seja chato e quero verificar o que aconteceu antes de te passar uma informação errada.”</div>
+        <div class="msg agent"><b>English adaptation:</b> “I understand how frustrating that can be. I’d like to check what happened first so I can give you accurate information rather than make assumptions.”</div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section>
+  <div class="section-head">
+    <h2>My approach</h2>
+    <p>A simple framework I use in customer-facing scenarios.</p>
+  </div>
+  <div class="process">
+    <div class="step"><span>01</span><h3>Listen</h3><div>Understand the customer’s actual concern.</div></div>
+    <div class="step"><span>02</span><h3>Clarify</h3><div>Ask focused questions and verify the facts.</div></div>
+    <div class="step"><span>03</span><h3>Solve</h3><div>Provide the clearest available next step.</div></div>
+    <div class="step"><span>04</span><h3>Follow up</h3><div>Make sure the customer knows what happens next.</div></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="cta">
+    <div class="kicker" style="color:#b9c8df">Let’s connect</div>
+    <h2 style="color:white;margin-top:12px">I’m looking for opportunities where communication meets technology.</h2>
+    <p>Open to customer support, customer success, English communication and AI-related opportunities.</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Julia Ramos Azevedo · Portfolio projects are simulations created for demonstration purposes.
+</footer>
+</div>
+</body>
+</html>
