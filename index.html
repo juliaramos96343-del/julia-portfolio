@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Julia Ramos Azevedo — Professional Portfolio</title>
+<meta name="description" content="Bilingual Brazilian professional (Portuguese native, English C2) open to remote customer support, customer success and AI-related work.">
 <style>
 :root{
   --bg:#f7f7f5; --card:#ffffff; --ink:#171717; --muted:#666;
@@ -60,13 +61,23 @@ footer{padding:45px 0;color:#777;font-size:13px}
  .process{grid-template-columns:1fr 1fr}
  .navlinks{display:none}
 }
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:12px 20px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:14px}
+.btn.alt{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.cta .btn{background:#fff;color:var(--ink)}
+.navlinks a{text-decoration:none}
+html{scroll-behavior:smooth}
+.project{transition:box-shadow .2s}.project:hover{box-shadow:0 14px 40px rgba(0,0,0,.07)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.project li{color:#666}
+@media(max-width:760px){.grid2,.skills{grid-template-columns:1fr}.navlinks{display:flex;flex-wrap:wrap;gap:12px;font-size:12px}.section-head{display:block}.cta{padding:30px}}
 </style>
 </head>
 <body>
 <div class="container">
 <nav>
   <div class="logo">JRA.</div>
-  <div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+  <div class="navlinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
 </nav>
 
 <header class="hero">
@@ -78,12 +89,13 @@ footer{padding:45px 0;color:#777;font-size:13px}
       strong English communication skills, and a growing focus on customer support, customer success and AI-related work.
     </p>
     <div class="pillrow">
-      <span class="pill">English — Advanced</span>
+      <span class="pill">English — C2 (EF SET)</span>
       <span class="pill">Portuguese — Native</span>
       <span class="pill">Problem Solving</span>
       <span class="pill">AI Tools</span>
       <span class="pill">Written Communication</span>
     </div>
+    <div class="btns"><a class="btn" href="Julia_Ramos_Resume_Web.pdf" download>Download resume</a><a class="btn alt" href="#contact">Contact me</a></div>
   </div>
   <div class="photo-wrap"><img class="photo" src="julia-profile.jpg" alt="Julia Ramos Azevedo"></div>
 </header>
@@ -99,6 +111,9 @@ footer{padding:45px 0;color:#777;font-size:13px}
         I enjoy understanding what people need, organizing information and turning a confusing situation into a clear next step.
         My background combines technology education, hospitality and food production, which has helped me develop adaptability,
         attention to detail and the ability to work in fast-moving environments.
+      </p>
+      <p>
+        At my last restaurant job, I often explained the menu and dishes to English-speaking customers.
       </p>
       <p>
         I’m especially interested in opportunities where I can use English every day and combine communication with technology.
@@ -117,6 +132,11 @@ footer{padding:45px 0;color:#777;font-size:13px}
       </div>
     </div>
   </div>
+</section>
+
+<section id="experience">
+<div class="section-head"><h2>Experience</h2><p>Real work, with real customers.</p></div>
+<div class="projects"><article class="project"><h3>Cook / Attendant — Subte Vegan</h3><p>São Paulo, Brazil · April 2026 – November 2026</p><ul><li>Explained the menu and dishes to English-speaking customers.</li><li>Served customers and helped with orders and requests.</li><li>Maintained quality and hygiene standards.</li></ul></article><article class="project"><h3>Culinary Intern — A Casa do Porco</h3><p>Michelin Bib Gourmand and Green Star · São Paulo · May 2024 – August 2024</p><ul><li>Worked in the pastry and hot kitchen sections.</li><li>Stayed organized under pressure.</li></ul></article></div>
 </section>
 
 <section id="projects">
@@ -187,7 +207,9 @@ footer{padding:45px 0;color:#777;font-size:13px}
       </div>
       <div class="chat">
         <div class="msg customer"><b>Prompt:</b> “I was charged after requesting cancellation. What happened?”</div>
-        <div class="msg agent"><b>Evaluation:</b> Prefer the response that acknowledges the concern, avoids inventing account details, clearly explains the next verification step and does not promise a refund before checking the account.</div>
+        <div class="msg agent"><b>Response A:</b> “Don’t worry! That charge was a mistake, and your refund is already on its way.”</div>
+        <div class="msg agent"><b>Response B:</b> “I’m sorry about this unexpected charge. I’d like to check when your cancellation was requested and when the payment was processed. Once I’ve verified that, I’ll explain what happened and what options are available.”</div>
+        <div class="msg customer"><b>My evaluation:</b> Response B is better. It acknowledges the concern, explains the next verification step and makes no promises before checking the account. Response A states facts it cannot know and promises a refund.</div>
       </div>
     </article>
 
@@ -223,11 +245,23 @@ footer{padding:45px 0;color:#777;font-size:13px}
   </div>
 </section>
 
+<section id="education">
+<div class="section-head"><h2>Education & certifications</h2><p>Languages: Portuguese (native), English (C2), Spanish (basic).</p></div>
+<div class="grid2"><article class="project"><h3>Bachelor’s Degree in Gastronomy</h3><p>Anhembi Morumbi · 2023 – 2025</p></article><article class="project"><h3>Technical Certificate in Internet Computing</h3><p>ETEC Rio Grande da Serra · 2019 – 2022 · Included design, marketing and web development</p></article><article class="project"><h3>EF SET English Certificate — C2 Proficient</h3><p>December 2026 · Reading and listening</p></article><article class="project"><h3>Elevating Your English: Communicating as a Leader</h3><p>Santander Open Academy · December 2026 · 9 modules</p></article></div>
+</section>
+
+<section id="toolkit">
+<div class="section-head"><h2>Toolkit</h2><p>Tools and technical background.</p></div>
+<div class="skills"><div class="skill">Google Workspace</div><div class="skill">Microsoft Office</div><div class="skill">Adobe Photoshop</div><div class="skill">Web, layout & logo design</div><div class="skill">Visual Studio</div><div class="skill">Web development & databases</div></div>
+</section>
+
 <section id="contact">
   <div class="cta">
     <div class="kicker" style="color:#b9c8df">Let’s connect</div>
     <h2 style="color:white;margin-top:12px">I’m looking for opportunities where communication meets technology.</h2>
     <p>Open to customer support, customer success, English communication and AI-related opportunities.</p>
+    <p>Based in São Paulo, Brazil · Open to international remote work</p>
+    <div class="btns"><a class="btn" href="mailto:julia.ramos.96343@gmail.com">julia.ramos.96343@gmail.com</a></div>
   </div>
 </section>
 
